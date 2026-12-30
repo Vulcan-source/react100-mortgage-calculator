@@ -1,1 +1,105 @@
 /* Add your custom css here */
+.calculator {
+    box-sizing: border-box;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.calculator h1 {
+    margin: 0 0 1.5rem;
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.field {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.field label{
+    font-weight: 600;
+}
+
+.field input,
+.field select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #868e96;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.calculator button {
+  padding: 0.65rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #1d5fbf;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculator button:hover {
+  background-color: #174c99;
+}
+
+.calculator :focus-visible {
+  outline: 3px solid #5b9bf0;
+  outline-offset: 2px;
+}
+
+#output {
+  min-height: 2rem;
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Bonus: amortization schedule */
+.schedule h2 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.table-wrapper {
+  max-height: 420px;
+  overflow: auto;
+  border: 1px solid #868e96;
+  border-radius: 6px;
+}
+
+.schedule table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.schedule th,
+.schedule td {
+  padding: 0.5rem 0.75rem;
+  text-align: right;
+}
+
+.schedule th {
+  position: sticky;
+  top: 0;
+  background-color: #1d5fbf;
+  color: #ffffff;
+}
+
+.schedule tbody tr:nth-child(even) {
+  background-color: rgba(128, 128, 128, 0.15);
+}
+
+@media (max-width: 480px) {
+  .field {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
